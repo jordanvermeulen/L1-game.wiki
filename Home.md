@@ -1,10 +1,15 @@
-what is the game
+float e mike
 
-how do you win?lose
+go for as long as you can without touching the defender
 
-what keys are used
+spacebar
 
 what vars, constants and functions needed
-- add details to the functions
 
+ player ypos as he will be jumping up.
+a constant will be the player xpos as he is not going to be moving.
+
+defenderXpos
+
+    
 eg var playerXpos = num
