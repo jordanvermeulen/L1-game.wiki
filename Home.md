@@ -1,15 +1,22 @@
-floaty mike
+-floaty mike
 
-go for as long as you can without touching the defender
+ -go for as long as you can without touching the defender
 
-spacebar
+ -var playerXpos = num;
+    var playerYpos = num;
+    var playerXspeed = num;
+    var playerYspeed = num;
+    var PLAYER_SIZE = num;
+ 
+ -what vars, constants and functions needed
 
-what vars, constants and functions needed
+-function player jump
+- function defender move
+-function defender touch = end game
+- function touch edge = end game
+- function keep score = +1/5 secs
 
- player ypos as he will be jumping up.
-a constant will be the player xpos as he is not going to be moving.
-defenderXpos will be moving along bottom of screen from right to left until off and a new defender appears
 
-playerYpos increase = spacebar
+-playerYpos increase = spacebar
     
 
